@@ -1,0 +1,464 @@
+<!--
+============================================================
+    Website Portfolio & CV Pribadi
+    Nama    : Muhammad Farrel Satrio Adipramana
+    NIM     : 25.12.3569
+    Kelas   : 25SI03
+    Tanggal : 21 Mei 2026
+    Mata Kuliah : Pengenalan Perancangan Website (UTS)
+============================================================
+-->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Form Penawaran Kerja Sama - Muhammad Farrel Satrio Adipramana Portfolio">
+    <meta name="author" content="Muhammad Farrel Satrio Adipramana">
+    <title>Kerja Sama - Muhammad Farrel Satrio Adipramana</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-icon"><i class="bi bi-briefcase-fill"></i></span>
+                Portfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house-door-fill me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="kerjasama.html">
+                            <i class="bi bi-people-fill me-1"></i>Kerja Sama
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="hero-header" style="margin-top: 62px;">
+        <div class="container text-center">
+            <h1 class="hero-title fade-in">
+                <i class="bi bi-people-fill me-2"></i>Kerjasama
+                <span class="accent-line"></span>
+            </h1>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-xl-7">
+
+                    <div class="glass-card fade-in form-section">
+                        <div class="form-header">
+                            <h2><i class="bi bi-envelope-paper-fill text-maroon me-2"></i>Formulir Penawaran Kerjasama</h2>
+                            <p>Silakan isi formulir di bawah ini jika Anda tertarik untuk bekerja sama. Kami akan segera menghubungi Anda.</p>
+                            <div class="divider"></div>
+                        </div>
+                        <form id="formKerjasama">
+                            <div class="mb-3">
+                                <label for="inputNama" class="form-label">
+                                    <i class="bi bi-person-fill text-maroon me-1"></i>Nama Lengkap
+                                </label>
+                                <input type="text" class="form-control" id="inputNama" name="nama" 
+                                       placeholder="Masukkan nama lengkap Anda" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputAlamat" class="form-label">
+                                    <i class="bi bi-geo-alt-fill text-maroon me-1"></i>Alamat
+                                </label>
+                                <input type="text" class="form-control" id="inputAlamat" name="alamat" 
+                                       placeholder="Masukkan alamat lengkap Anda">
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputNoWA" class="form-label">
+                                    <i class="bi bi-whatsapp text-maroon me-1"></i>No. WA
+                                </label>
+                                <div class="input-group">
+                                    <span class="input-group-text" style="background: rgba(107,29,29,0.3); border: 1px solid rgba(107,29,29,0.3); color: var(--off-white); font-weight: 600; font-size: 0.9rem;">+62</span>
+                                    <input type="text" class="form-control" id="inputNoWA" name="no_wa" 
+                                           placeholder="8xx-xxxx-xxxx" maxlength="13" inputmode="numeric">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputEmail" class="form-label">
+                                    <i class="bi bi-envelope-fill text-maroon me-1"></i>Email
+                                </label>
+                                <input type="email" class="form-control" id="inputEmail" name="email" 
+                                       placeholder="contoh@email.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-gender-ambiguous text-maroon me-1"></i>Jenis Kelamin
+                                </label>
+                                <div class="d-flex gap-4 mt-1">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="jenisKelamin" 
+                                               id="radioLaki" value="Laki-Laki">
+                                        <label class="form-check-label" for="radioLaki">Laki-Laki</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="jenisKelamin" 
+                                               id="radioPerempuan" value="Perempuan">
+                                        <label class="form-check-label" for="radioPerempuan">Perempuan</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-tags-fill text-maroon me-1"></i>Bidang Kerjasama
+                                </label>
+                                <div class="row g-2 mt-1">
+                                    <div class="col-sm-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" name="bidang[]" 
+                                                   id="checkMultimedia" value="Multimedia">
+                                            <label class="form-check-label" for="checkMultimedia">Multimedia</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" name="bidang[]" 
+                                                   id="checkWebDev" value="Web Development">
+                                            <label class="form-check-label" for="checkWebDev">Web Development</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" name="bidang[]" 
+                                                   id="checkDesain" value="Desain Grafis">
+                                            <label class="form-check-label" for="checkDesain">Desain Grafis</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" name="bidang[]" 
+                                                   id="checkDataScience" value="Data Science">
+                                            <label class="form-check-label" for="checkDataScience">Data Science</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="inputFile" class="form-label">
+                                    <i class="bi bi-paperclip text-maroon me-1"></i>File Penawaran
+                                </label>
+                                <input class="form-control" type="file" id="inputFile" name="file_penawaran" 
+                                       accept=".pdf,.doc,.docx,.jpg,.png">
+                                <div class="form-text" style="color: var(--gray); font-size: 0.8rem;">
+                                    Format: PDF, DOC, DOCX, JPG, PNG (maks. 5MB)
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="inputTanggal" class="form-label">
+                                    <i class="bi bi-calendar-event-fill text-maroon me-1"></i>Tanggal Pelaksanaan
+                                </label>
+                                <input type="datetime-local" class="form-control" id="inputTanggal" name="tanggal_pelaksanaan">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="selectDomisili" class="form-label">
+                                    <i class="bi bi-building text-maroon me-1"></i>Domisili
+                                </label>
+                                <select class="form-select" id="selectDomisili" name="domisili">
+                                    <option value="" selected disabled>-- Pilih Domisili --</option>
+                                    <option value="Jakarta">DKI Jakarta</option>
+                                    <option value="Bandung">Bandung</option>
+                                    <option value="Surabaya">Surabaya</option>
+                                    <option value="Yogyakarta">Yogyakarta</option>
+                                    <option value="Semarang">Semarang</option>
+                                    <option value="Medan">Medan</option>
+                                    <option value="Makassar">Makassar</option>
+                                    <option value="Bali">Bali</option>
+                                    <option value="Lainnya">Lainnya</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="inputPesan" class="form-label">
+                                    <i class="bi bi-chat-dots-fill text-maroon me-1"></i>Deskripsi Kerjasama
+                                </label>
+                                <textarea class="form-control" id="inputPesan" name="pesan" rows="5" 
+                                          placeholder="Jelaskan secara singkat proyek atau kerjasama yang Anda tawarkan..."></textarea>
+                            </div>
+
+                            <div class="divider"></div>
+                            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                                <button type="submit" class="btn btn-maroon" id="btnSubmit">
+                                    <i class="bi bi-send-fill me-2"></i>Submit
+                                </button>
+                                <button type="button" class="btn btn-outline-maroon" id="btnReset">
+                                    <i class="bi bi-arrow-counterclockwise me-2"></i>Reset
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="successOverlay" class="success-overlay">
+        <div class="success-modal">
+            <div class="success-icon">
+                <i class="bi bi-check-circle-fill"></i>
+            </div>
+            <h3>Berhasil Terkirim!</h3>
+            <p>Terima kasih telah mengisi formulir kerjasama. Kami akan segera menghubungi Anda melalui email atau WhatsApp.</p>
+            <button type="button" class="btn btn-maroon" id="btnCloseModal">
+                <i class="bi bi-x-lg me-2"></i>Tutup
+            </button>
+        </div>
+    </div>
+    <style>
+        .success-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .success-overlay.show {
+            display: flex;
+            opacity: 1;
+        }
+        .success-modal {
+            background: rgba(26, 26, 26, 0.95);
+            border: 1px solid rgba(107, 29, 29, 0.4);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            max-width: 420px;
+            width: 90%;
+            box-shadow: 0 8px 40px rgba(107, 29, 29, 0.3), 0 0 60px rgba(107, 29, 29, 0.1);
+            transform: scale(0.8) translateY(20px);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .success-overlay.show .success-modal {
+            transform: scale(1) translateY(0);
+        }
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.2rem;
+            background: linear-gradient(135deg, #1a6b3c, #28a85a);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: popIn 0.5s ease 0.2s both;
+        }
+        .success-icon i {
+            font-size: 2.5rem;
+            color: #fff;
+        }
+        .success-modal h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #f5f0f0;
+            margin-bottom: 0.6rem;
+        }
+        .success-modal p {
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        @keyframes popIn {
+            0% { transform: scale(0); opacity: 0; }
+            60% { transform: scale(1.15); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <span class="brand-icon"><i class="bi bi-briefcase-fill"></i></span>
+                            Portfolio
+                        </div>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/bettercall.ell/" target="_blank" rel="noopener noreferrer" title="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/farrel-satrio-161433342" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/MFSA01" target="_blank" rel="noopener noreferrer" title="GitHub">
+                                <i class="bi bi-github"></i>
+                            </a>
+                            <a href="https://www.facebook.com/share/1B77nBnC9D/" target="_blank" rel="noopener noreferrer" title="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <h5 class="footer-title">Navigasi</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="bi bi-chevron-right"></i>Home</a></li>
+                            <li><a href="kerjasama.html"><i class="bi bi-chevron-right"></i>Kerja Sama</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <h5 class="footer-title">Hubungi Saya</h5>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <ul class="list-unstyled footer-contact">
+                                    <li>
+                                        <i class="bi bi-geo-alt-fill"></i>
+                                        <span>Yogyakarta, Indonesia</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-telephone-fill"></i>
+                                        <span>+62 857-8687-9706</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6">
+                                <ul class="list-unstyled footer-contact">
+                                    <li>
+                                        <i class="bi bi-envelope-fill"></i>
+                                        <span>m.farrel916@students.amikom.ac.id</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-mortarboard-fill"></i>
+                                        <span>Universitas AMIKOM Yogyakarta</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p>&copy; 2026 <a href="index.html">Muhammad Farrel Satrio Adipramana</a>. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <p>Made with <span class="footer-heart"><i class="bi bi-heart-fill"></i></span> for UTS Pengenalan Perancangan Website</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('mainNavbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        document.getElementById('formKerjasama').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            if (!this.checkValidity()) {
+                this.classList.add('was-validated');
+                return;
+            }
+
+            const formData = new FormData(this);
+            const data = {};
+            formData.forEach(function (value, key) {
+                if (data[key]) {
+                    if (!Array.isArray(data[key])) {
+                        data[key] = [data[key]];
+                    }
+                    data[key].push(value);
+                } else {
+                    data[key] = value;
+                }
+            });
+            const overlay = document.getElementById('successOverlay');
+            overlay.style.display = 'flex';
+            setTimeout(function () {
+                overlay.classList.add('show');
+            }, 10);
+
+            document.getElementById('formKerjasama').reset();
+            this.classList.remove('was-validated');
+            setTimeout(function () {
+                closeSuccessModal();
+            }, 4000);
+        });
+
+        function closeSuccessModal() {
+            const overlay = document.getElementById('successOverlay');
+            overlay.classList.remove('show');
+            setTimeout(function () {
+                overlay.style.display = 'none';
+            }, 300);
+        }
+
+        document.getElementById('btnCloseModal').addEventListener('click', closeSuccessModal);
+        document.getElementById('successOverlay').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closeSuccessModal();
+            }
+        });
+        document.getElementById('btnReset').addEventListener('click', function () {
+            if (confirm('Apakah Anda yakin ingin reset?')) {
+                document.getElementById('formKerjasama').reset();
+            }
+        });
+        document.getElementById('inputNoWA').addEventListener('input', function (e) {
+            var digits = this.value.replace(/\D/g, '');
+
+            if (digits.length > 12) {
+                digits = digits.substring(0, 12);
+            }
+            var formatted = '';
+            if (digits.length > 0) {
+                formatted = digits.substring(0, 3);
+            }
+            if (digits.length > 3) {
+                formatted += '-' + digits.substring(3, 7);
+            }
+            if (digits.length > 7) {
+                formatted += '-' + digits.substring(7, 12);
+            }
+
+            this.value = formatted;
+        });
+
+        document.getElementById('inputNoWA').addEventListener('keypress', function (e) {
+            if (!/[0-9]/.test(e.key)) {
+                e.preventDefault();
+            }
+        });
+    </script>
+
+</body>
+</html>
